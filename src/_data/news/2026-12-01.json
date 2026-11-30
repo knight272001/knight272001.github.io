@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "category": "政治",
+      "title": "西班牙右派政黨準備協商組成聯合政府，桑切斯敗選辭去社會勞工黨黨魁",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+    },
+    {
+      "category": "政治",
+      "title": "中朝官媒宣布金正恩應習近平邀請將對中國進行國事訪問",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+    },
+    {
+      "category": "政治",
+      "title": "瑞典中間黨倒戈，克里斯特森再度當選總理，組成右傾少數政府",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+    },
+    {
+      "category": "政治",
+      "title": "巴黎上訴法院維持沙科吉利比亞競選資金案共謀罪5年徒刑",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612"
+    },
+    {
+      "category": "政治",
+      "title": "涉化武攻擊遭法國通緝的敘利亞前將領哈桑在黎巴嫩被捕",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+    },
+    {
+      "category": "政治",
+      "title": "愛沙尼亞以俄方破壞陰謀為由，關閉對俄邊境口岸至少6個月",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441"
+    },
+    {
+      "category": "政治",
+      "title": "8名立委當選地方首長，中選會研議立委補選日期",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838023"
+    },
+    {
+      "category": "政治",
+      "title": "中國海警稱在台灣東部海域常態化執法巡查，海巡署監控2艘海警船",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838014"
+    },
+    {
+      "category": "政治",
+      "title": "巴紐總理馬拉佩：關閉台灣駐處是為換取中國支持布干維爾問題立場",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/politics/international-relations/papua-new-guinea-traded-taiwan-for-china-s-support-on-bougainville-marape"
+    },
+    {
+      "category": "政治",
+      "title": "印度莫迪政府推動國會擴席並設婦女保障席次，反對黨表達疑慮",
+      "source": "半島電視台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women"
+    },
+    {
+      "category": "經濟",
+      "title": "印度7至9月經濟成長7.9%，優於預期",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth"
+    },
+    {
+      "category": "經濟",
+      "title": "德國11月通膨率降至2.7%，能源價格年增9.6%",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/6811/9911758"
+    },
+    {
+      "category": "經濟",
+      "title": "台股大漲1811點收在41119點，11月累計跌逾9%",
+      "source": "香港電台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879766-20261130.htm"
+    },
+    {
+      "category": "經濟",
+      "title": "英國能源價格上限1月將調升26%，財政大臣建議家庭考慮固定費率",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o"
+    },
+    {
+      "category": "經濟",
+      "title": "日產與賓士合資的墨西哥組裝廠將出售給越南電動車廠VinFast",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/business/automobiles/nissan-to-sell-mexico-assembly-plant-to-vietnam-ev-maker-vinfast"
+    },
+    {
+      "category": "經濟",
+      "title": "中國宣布對特定規格腿式機器人實施出口管制，人形機器人不在其列",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
+    },
+    {
+      "category": "經濟",
+      "title": "OTP簡訊遭木馬攔截盜轉，金管會要求銀行公會檢討、研議改採生物辨識",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838017"
+    },
+    {
+      "category": "經濟",
+      "title": "英國建商Vistry尋求5億英鎊增資，股價單日重挫75%",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss"
+    },
+    {
+      "category": "經濟",
+      "title": "澳洲房價創40年來最大最快跌幅，8個月中位數下跌8.1萬澳元",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates"
+    },
+    {
+      "category": "經濟",
+      "title": "迦納金融業遭網攻，央行暫時限制銀行與行動錢包提款",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+    },
+    {
+      "category": "科技",
+      "title": "Anthropic找到攻擊格密碼的理論方法，該加密原被認為可抵禦量子電腦",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+      "category": "科技",
+      "title": "黃仁勳赴國會前，輝達要求非美國雲端業者監控GPU庫存以防走私中國",
+      "source": "The Register",
+      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+    },
+    {
+      "category": "科技",
+      "title": "OpenAI反訴蘋果，指其透過前員工竊取商業機密並阻撓硬體供應商合作",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    },
+    {
+      "category": "科技",
+      "title": "Anthropic宣布下一代模型預訓練延後6週，處理安全與自我改進疑慮",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    },
+    {
+      "category": "科技",
+      "title": "AWS推出AI文件、試算表與簡報應用Quick Docs等，12月起陸續上線",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/"
+    },
+    {
+      "category": "科技",
+      "title": "Perplexity遭集體訴訟，被控Comet瀏覽器關閉追蹤後仍蒐集瀏覽紀錄",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/"
+    },
+    {
+      "category": "科技",
+      "title": "英國首相伯納姆：勞動與年金部遭網攻，攻擊者可能使用AI工具",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
+    },
+    {
+      "category": "科技",
+      "title": "New Balance日本委外分析平台遭入侵，約374萬筆會員資料恐受影響",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/180889"
+    },
+    {
+      "category": "科技",
+      "title": "香港卓健醫療資料庫遭未經授權查閱，私隱公署指恐影響約30萬人",
+      "source": "香港電台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm"
+    },
+    {
+      "category": "科技",
+      "title": "日本擬將自駕車召回範圍擴及AI軟體開發商",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers"
+    },
+    {
+      "category": "文化與社會",
+      "title": "墨西哥南部恰帕斯州規模6.8地震，3天內西半球第3起強震",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+    },
+    {
+      "category": "文化與社會",
+      "title": "剛果民主共和國東部伊波拉疫情死亡人數逾6000，醫護人員遭攻擊",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response"
+    },
+    {
+      "category": "文化與社會",
+      "title": "新莊建案工地磚牆倒塌，3名工人受困，2人送醫不治",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838019"
+    },
+    {
+      "category": "文化與社會",
+      "title": "U2前經紀人保羅‧麥吉尼斯辭世，享年75歲",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "雅典舊衛城博物館改裝後重新開放，展出當代藝術與古物",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities"
+    },
+    {
+      "category": "文化與社會",
+      "title": "電影玩笑涉米開朗基羅大衛像，佛羅倫斯法院判Netflix賠償逾40萬歐元",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke"
+    },
+    {
+      "category": "文化與社會",
+      "title": "東京JR馬喰町站女大學生遭推落軌道身亡，20歲中國籍學生被捕",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/6809/9911771"
+    },
+    {
+      "category": "文化與社會",
+      "title": "德國特里爾因潛在安全威脅關閉聖誕市集與公家機關",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995"
+    },
+    {
+      "category": "文化與社會",
+      "title": "智利逮捕14名法國跑團成員，涉闖入阿塔卡馬巨人考古遺址",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "屏東萬丹畜牧場偷排廢水，懸浮固體超標69倍，最高可罰2000萬元",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/7327/9911751"
+    }
+  ]
+}
