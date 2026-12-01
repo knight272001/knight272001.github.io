@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "category": "政治",
+      "title": "金正恩搭專列抵北京展開首次國事訪問，與習近平舉行會談",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+    },
+    {
+      "category": "政治",
+      "title": "艾森柯特宣布與各黨達成聯合政府協議，稱即將出任以色列總理",
+      "source": "亞洲新聞台",
+      "url": "https://www.channelnewsasia.com/world/eisenkot-israel-government-netanyahu-coalition-trump-6596901"
+    },
+    {
+      "category": "政治",
+      "title": "聯合國調查：以色列在黎巴嫩衝突中恐犯下戰爭罪及危害人類罪",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+    },
+    {
+      "category": "政治",
+      "title": "俄羅斯對烏克蘭發動大規模飛彈攻擊，基輔至少5死，橋樑與交通設施受襲",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531"
+    },
+    {
+      "category": "政治",
+      "title": "印度下議院通過國會擴席50%並重劃選區法案，部分反對黨倒戈支持",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+    },
+    {
+      "category": "政治",
+      "title": "舒默擊敗范霍倫挑戰，獲選為美國參議院民主黨多數黨領袖",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
+    },
+    {
+      "category": "政治",
+      "title": "杜特蒂國際刑事法院審判，諾貝爾和平獎得主瑞薩以首位控方證人出庭",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376463/nobel-winner-maria-ressa-testifies-duterte-icc-trial-recalls-drug-war-horror"
+    },
+    {
+      "category": "政治",
+      "title": "美國國務院批中國海警在台灣以東活動屬蓄意脅迫、破壞穩定",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/10930/9914409"
+    },
+    {
+      "category": "政治",
+      "title": "準金門縣長陳玉珍隨國民黨訪團赴北京會見宋濤，陸委會提醒注意國安",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838095"
+    },
+    {
+      "category": "政治",
+      "title": "川普稱土耳其同意放棄俄製S-400防空系統，美方將出售F-35戰機",
+      "source": "半島電視台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+    },
+    {
+      "category": "經濟",
+      "title": "福特宣布將停止德國科隆廠汽車生產，結束在德逾百年造車歷史",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+    },
+    {
+      "category": "經濟",
+      "title": "泰晤士水務債權人提出100億英鎊「最終」紓困方案，盼避免收歸國有",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer"
+    },
+    {
+      "category": "經濟",
+      "title": "美國10月職位空缺升至773.9萬個，創逾2年新高",
+      "source": "香港電台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879959-20261201.htm"
+    },
+    {
+      "category": "經濟",
+      "title": "WSTS預測明年全球半導體市場成長44%，規模達2.59兆美元",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts"
+    },
+    {
+      "category": "經濟",
+      "title": "南韓11月出口年增100.2%，今年累計出口首度突破1兆美元",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/"
+    },
+    {
+      "category": "經濟",
+      "title": "美國罕見發布在華經商風險警示，指北京新規使營商環境顯著惡化",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+    },
+    {
+      "category": "經濟",
+      "title": "伊朗里亞爾一度貶破300萬兌1美元創新低，平均通膨率76.8%",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838201"
+    },
+    {
+      "category": "經濟",
+      "title": "歐洲央行總裁拉加德可望出任達沃斯論壇主辦單位世界經濟論壇主席",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb"
+    },
+    {
+      "category": "經濟",
+      "title": "日本鹽野義製藥將以8億美元收購英國抗真菌藥開發商F2G",
+      "source": "日經亞洲",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-shionogi-to-buy-uk-antifungal-developer-for-800mn"
+    },
+    {
+      "category": "經濟",
+      "title": "香港與廣東簽新供水協議，2028年起以人民幣支付東江水費用",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive"
+    },
+    {
+      "category": "科技",
+      "title": "黃仁勳國會閉門聽證前聲明：不認為曾向涉嫌中國間諜黃樂提供機密資訊",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+      "category": "科技",
+      "title": "加拿大政府偵測到駭客利用AI工具入侵，部分公共網站將暫時下線",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
+    },
+    {
+      "category": "科技",
+      "title": "OpenAI前沿模型5小時破解英國AI安全研究所最難資安測試題",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+    },
+    {
+      "category": "科技",
+      "title": "亞馬遜發表首款自研開放權重模型Ergo，參數達1.1兆",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "category": "科技",
+      "title": "中華電信遭駭客利用AI攻擊，約4.6萬筆過往抽獎個資疑遭存取",
+      "source": "iThome",
+      "url": "https://www.ithome.com.tw/news/180911"
+    },
+    {
+      "category": "科技",
+      "title": "馬來西亞要求美國提供輝達先進晶片進口商名單，以防轉運",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls"
+    },
+    {
+      "category": "科技",
+      "title": "字節跳動CapCut上架ChatGPT外掛，可用對話生成與剪輯影片",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+    },
+    {
+      "category": "科技",
+      "title": "Meta將推出找尋在地活動的新App「IRL」，預計2027年上線",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"
+    },
+    {
+      "category": "科技",
+      "title": "中國醫藥大學附設醫院系統疑遭網攻，掛號、看診與領藥一度癱瘓",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838196"
+    },
+    {
+      "category": "科技",
+      "title": "美國CISA警告：已處理多起利用AI自動化攻擊政府與關鍵基礎設施事件",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+    },
+    {
+      "category": "文化與社會",
+      "title": "英國影星米高肯恩辭世，享壽93歲",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+    },
+    {
+      "category": "文化與社會",
+      "title": "載移民船隻在茅利塔尼亞外海翻覆，至少224人罹難",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "牛津年度代表字揭曉：「slopaganda」，反映AI假訊息隱憂",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529"
+    },
+    {
+      "category": "文化與社會",
+      "title": "約旦河西岸兩座巴勒斯坦教堂遭以色列極端分子縱火，美國大使譴責",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "南加州強烈冬季風暴來襲，當局警告恐有致命山洪並下令疏散",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo"
+    },
+    {
+      "category": "文化與社會",
+      "title": "哥白尼氣候服務：全球均溫首度連續一週高於工業化前2°C",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+    },
+    {
+      "category": "文化與社會",
+      "title": "印度砂石車與巴士相撞翻覆，至少26死12傷",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838209"
+    },
+    {
+      "category": "文化與社會",
+      "title": "疑為盜墓出土文物，邦瀚斯巴黎拍賣撤下3件春秋時期青銅器",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376457/ancient-chinese-bronzes-flagged-looted-relics-pulled-bonhams-paris-auction"
+    },
+    {
+      "category": "文化與社會",
+      "title": "受害者團體強烈反對，英國第四頻道開播前撤下休‧愛德華茲紀錄片",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary"
+    },
+    {
+      "category": "文化與社會",
+      "title": "卑南族木雕師哈古獲國家工藝成就獎，為首位得獎原住民藝師",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6885/9914314"
+    }
+  ]
+}
