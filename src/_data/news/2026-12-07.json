@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "category": "政治",
+      "title": "以色列前參謀總長艾森科特宣布籌組新政府，可望取代內塔尼亞胡",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+    },
+    {
+      "category": "政治",
+      "title": "美國參議院民主黨領袖舒默宣布2028年不尋求連任",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+      "category": "政治",
+      "title": "甘比亞總統巴羅以些微差距贏得第三任期",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+    },
+    {
+      "category": "政治",
+      "title": "葉門青年運動（胡塞）無人機擊中利雅德地標費薩里亞大樓",
+      "source": "半島電視台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "category": "政治",
+      "title": "以色列夜間空襲加薩，哈瑪斯軍事部門首領身亡",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+    },
+    {
+      "category": "政治",
+      "title": "烏克蘭總統澤倫斯基訪問英國，盼強化雙邊合作",
+      "source": "亞洲新聞台",
+      "url": "https://www.channelnewsasia.com/world/volodymyr-zelenskyy-vist-uk-andy-burnham-6608131"
+    },
+    {
+      "category": "政治",
+      "title": "法國極右派勒朋赴羅馬出席義大利總理梅洛尼主辦的政治活動",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo"
+    },
+    {
+      "category": "政治",
+      "title": "巴西最高法院多數支持可能縮短前總統波索納洛刑期的法律",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence"
+    },
+    {
+      "category": "政治",
+      "title": "台中市長選舉13處投開票所藍綠同票，江啟臣籲中選會調查",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/125082/9923766"
+    },
+    {
+      "category": "政治",
+      "title": "選後中國海警船關閉AIS駛入東沙海域，喊話「中華民國不存在」",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/10930/9923728"
+    },
+    {
+      "category": "經濟",
+      "title": "美股啟動每週五天、每天23小時交易",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+    },
+    {
+      "category": "經濟",
+      "title": "賓士勞資達初步協議：員工增加工時不加薪，換取保留德國工廠",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/6811/9923704"
+    },
+    {
+      "category": "經濟",
+      "title": "Etsy新條款允許以賣家內容訓練AI，部分賣家耶誕旺季關店抗議",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+    },
+    {
+      "category": "經濟",
+      "title": "韓國貿易協會預測南韓2027年出口將達1.4兆美元",
+      "source": "韓聯社",
+      "url": "https://en.yna.co.kr/view/AEN20261206000900320"
+    },
+    {
+      "category": "經濟",
+      "title": "國道拖吊費30年來首度調漲，2027年元旦起漲1至2成",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838857"
+    },
+    {
+      "category": "經濟",
+      "title": "傳遭輝達要求暫停AI伺服器出貨，仁寶、華碩發重訊否認",
+      "source": "科技新報",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/"
+    },
+    {
+      "category": "經濟",
+      "title": "印度香料航空會計師對公司能否持續經營提出疑慮",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377018/auditors-indias-spicejet-raise-doubts-over-airlines-survival"
+    },
+    {
+      "category": "經濟",
+      "title": "巴里克黃金暫停巴基斯坦Reko Diq礦區營運，此前武裝分子殺害8名人質",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    },
+    {
+      "category": "經濟",
+      "title": "安永分析：德國車廠第三季營收下滑，競爭力落後各國同業",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383"
+    },
+    {
+      "category": "經濟",
+      "title": "經濟部：玻璃纖維、光阻劑等四項傳產打入AI供應鏈，產值轉為高成長",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/7238/9923753"
+    },
+    {
+      "category": "科技",
+      "title": "英國商業大臣拒絕另立新法規範AI",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    },
+    {
+      "category": "科技",
+      "title": "YouTube停止讓AI生成音樂營利，並推出聲音冒用偵測工具",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "category": "科技",
+      "title": "Steam取消新品節，獨立遊戲開發者頓失曝光管道",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+    },
+    {
+      "category": "科技",
+      "title": "中情局、聯邦調查局等機構網路遭入侵，美國官員懷疑與中國有關",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/zh/%E4%B8%AD%E6%83%85%E5%B1%80%E7%AD%89%E9%81%AD%E5%85%A5%E4%BE%B5-%E5%AA%92%E4%BD%93%E7%BE%8E%E5%AE%98%E5%91%98%E6%80%80%E7%96%91%E8%83%8C%E5%90%8E%E6%98%AF%E4%B8%AD%E5%9B%BD/a-80153085"
+    },
+    {
+      "category": "科技",
+      "title": "加州可望成為首個要求大型AI模型安全標準的州",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models"
+    },
+    {
+      "category": "科技",
+      "title": "台灣人壽、新光人壽傳資安異常，金管會要求檢討身分驗證機制",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838826"
+    },
+    {
+      "category": "科技",
+      "title": "中科院與美商合作研製的勁蜂四型無人機完成首次試飛",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838818"
+    },
+    {
+      "category": "科技",
+      "title": "香港爆發AI驅動網路攻擊潮，宏利、浸信會醫院受害",
+      "source": "南華早報",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans"
+    },
+    {
+      "category": "科技",
+      "title": "普林斯頓團隊以活體神經元打造三維運算裝置",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/"
+    },
+    {
+      "category": "科技",
+      "title": "南韓教育部明年3月起提供大學生免費使用付費版生成式AI",
+      "source": "韓聯社",
+      "url": "https://en.yna.co.kr/view/AEN20261206001500315"
+    },
+    {
+      "category": "文化與社會",
+      "title": "雪梨邦代海灘槍擊案一週年，民眾聚集悼念",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo"
+    },
+    {
+      "category": "文化與社會",
+      "title": "紐約數千人遊行過布魯克林大橋，悼念地鐵遇襲身亡的華裔廚師",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "伊朗首度開放女性考機車駕照，但須遵守頭巾規定",
+      "source": "德國之聲",
+      "url": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641"
+    },
+    {
+      "category": "文化與社會",
+      "title": "世衛秘書長：剛果民主共和國戰事加劇伊波拉疫情",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+    },
+    {
+      "category": "文化與社會",
+      "title": "馬德里18世紀卡普里喬宮修復完成，首度對外開放",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna"
+    },
+    {
+      "category": "文化與社會",
+      "title": "美國極簡主義作曲家拉蒙特・楊辭世，享壽91歲",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies"
+    },
+    {
+      "category": "文化與社會",
+      "title": "英國單日823名移民搭小船抵達，創今年新高",
+      "source": "亞洲新聞台",
+      "url": "https://www.channelnewsasia.com/world/uk-migration-small-boats-record-6608031"
+    },
+    {
+      "category": "文化與社會",
+      "title": "暴雨致污水溢流入海，南加州多處海灘關閉",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
+    },
+    {
+      "category": "文化與社會",
+      "title": "Windows XP經典桌布「Bliss」攝影師歐里爾辭世，享壽84歲",
+      "source": "聯合報",
+      "url": "https://udn.com/news/story/6812/9923634"
+    },
+    {
+      "category": "文化與社會",
+      "title": "12月高溫如盛夏，屏東三地門34度全台最高，金馬創12月紀錄",
+      "source": "公視",
+      "url": "https://news.pts.org.tw/article/838824"
+    }
+  ]
+}
