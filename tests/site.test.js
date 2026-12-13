@@ -95,7 +95,8 @@ test("real posts render and the empty digest stays intact", () => {
   assert.match(exclusive, /春節前，帶老娘去北港朝天宮還願/);
   assert.match(exclusive, /2026年2月9日/);
   assert.match(exclusive, /datetime="2026-02-09"/);
-  assert.match(home, /因應科技助長作弊歪風，韓國大考用災害示警細胞簡訊抓心存僥倖考生，49人露出馬腳/);
+  assert.match(home, /凡走過必留下痕跡/);
+  assert.match(home, /\/exclusives\/2026-12-13-footprints-left-behind\//);
   assert.match(home, /\/digests\/2026-11-25\//);
   assert.match(home, /世紀大驚奇：Jensen 風光重返 Nvidia/);
   assert.match(digests, /\/digests\/2026-11-25\//);
@@ -140,6 +141,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/",
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
+    "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
     "https://knight272001.github.io/exclusives/beigang-chaotian-temple-with-mom/",
     "https://knight272001.github.io/exclusives/four-beauties-screen-liquor/",
     "https://knight272001.github.io/exclusives/national-day-gongxi-mp-training-center/",
@@ -154,8 +156,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 8);
+  assert.equal(feed.match(/<item>/g).length, 9);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /凡走過必留下痕跡/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-13-footprints-left-behind\/<\/link>/);
   assert.match(feed, /世紀大驚奇：Jensen 風光重返 Nvidia/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/digests\/2026-11-25\/<\/link>/);
   assert.match(feed, /作弊作弊，臺灣要補強防弊：SR71 的 11\/20 社群動態/);
@@ -185,6 +189,30 @@ test("beigang exclusive is public and listed", () => {
   assert.match(post, /2026年2月9日/);
   assert.match(post, /<small>原刊於臉書，2026-02-09<\/small>/);
   assert.match(post, /誌之。/);
+});
+
+test("footprints exclusive is the newest public long-form", () => {
+  const post = decode(read("exclusives/2026-12-13-footprints-left-behind/index.html"));
+  const listing = decode(read("exclusives/index.html"));
+  const home = decode(read("index.html"));
+
+  assert.match(post, /<h1>凡走過必留下痕跡<\/h1>/);
+  assert.match(post, /datetime="2026-12-13"/);
+  assert.match(post, /2026年12月13日/);
+  assert.match(post, /<p>我一直認為，未來的考古學家如果探究今日的文化，勢必會採取一些很特別而且是空前的方法。<\/p>/);
+  assert.match(post, /<p>我自己也想過，如果有一天自己要離開人間，只要把自己的gmail及密碼一同交給我的兒子，小朋友就可以慢慢去探究我的一生。<\/p>/);
+  assert.match(post, /<p>曾經有人說過，今日的考古學家，很容易從先人的垃圾場遺址，去追溯先人曾有過的文明；而明日的考古學家呢\?\?我覺得從facebook、從youtube、從gmail，確實可以相當程度地掌握住前人的足跡。<\/p>/);
+  assert.match(post, /<p>今天有篇報導，指包括歐巴馬等人，都提醒大家，在網路上留過的點點滴滴，未來可以很輕易地被google到。 這是事實，我也深以為戒。<\/p>/);
+  assert.match(post, /<p>但是，網路的便利性是很難被取代的，如何取其利、避其弊，確實是門學問。<\/p>/);
+  assert.match(post, /<p>我想要表述一些若干可以放之四海而皆準的凡人心情，但是我無意曝露太多沒有必要的隱私。我想藉網路對於大家有些助益，但是倘若我曾有任何日後會害羞的思與行，我希望那些東西暫時留給自我，有一天離世了，那些不方便現在說的，也不妨公開。人的不完美與脆弱，容眾人再次肯定確認，也無啥不可。<\/p>/);
+  assert.match(post, /<hr>\s*<p><em>本文原創於 2009 年 9 月 10 日。<\/em><\/p>/);
+  assert.match(post, /明日的考古學家不必只挖垃圾場，從 facebook、youtube、gmail 就能掌握前人的足跡；網路便利難取代，取其利、避其弊是一門學問。/);
+  assert.doesNotMatch(post, /class="post-cover"/);
+
+  const titles = [...listing.matchAll(/<h2><a href="([^"]+)">([^<]+)<\/a><\/h2>/g)];
+  assert.equal(titles[0][1], "/exclusives/2026-12-13-footprints-left-behind/");
+  assert.equal(titles[0][2], "凡走過必留下痕跡");
+  assert.match(home, /<h2><a href="\/exclusives\/2026-12-13-footprints-left-behind\/">凡走過必留下痕跡<\/a><\/h2>/);
 });
 
 test("about and newsletter keep their embed markers", () => {
@@ -314,8 +342,8 @@ test("screen-behind exclusive is public with a cover and literal asterisks", () 
   assert.match(post, /property="og:description" content="同學會檯面下的心情，社群上的光鮮亮麗，亂世裡顧好家人、做點公益，也便是了。"/);
   assert.match(listing, /螢幕後面那本經/);
   assert.match(listing, /src="\/assets\/images\/trail-path.jpg"/);
-  assert.match(home, /因應科技助長作弊歪風，韓國大考用災害示警細胞簡訊抓心存僥倖考生，49人露出馬腳/);
-  assert.match(home, /href="\/exclusives\/2026-11-20-korea-csat-anti-cheating\/"/);
+  assert.match(home, /凡走過必留下痕跡/);
+  assert.match(home, /href="\/exclusives\/2026-12-13-footprints-left-behind\/"/);
 });
 
 test("four beauties post shows the bottle photo after the porcelain description", () => {
@@ -450,7 +478,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 8);
+  assert.equal(feed.match(/<item>/g).length, 9);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
