@@ -419,6 +419,21 @@ html[data-js] .theme-toggle {
   color: var(--bg);
 }
 
+.prose .write-me {
+  justify-content: flex-start;
+}
+
+.prose .write-me a {
+  color: var(--seal-ink);
+  text-decoration: none;
+}
+
+.prose .write-me a:hover {
+  background: var(--accent-ink);
+  border-color: var(--accent-ink);
+  color: var(--bg);
+}
+
 .kicker {
   margin: 0;
   color: var(--accent-ink);
