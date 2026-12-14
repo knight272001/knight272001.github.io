@@ -483,6 +483,60 @@ test("daily news pages list every link and stay out of rss", () => {
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
 
+test("private mv page is unlisted and noindex", () => {
+  const rel = "p/mv-tomorrow-k9m2/index.html";
+  const page = read(rel);
+  const slug = "mv-tomorrow-k9m2";
+  const drives = [
+    "1Pl_juqaDryZmvUy2c6bihdZeyxoE0e3Z",
+    "1NR5HqWhev1z0uuSA-KHuxzlNTDOTbEkO",
+  ];
+
+  assert.match(page, /<html lang="zh-Hant-TW">/);
+  assert.match(page, /<meta name="robots" content="noindex, nofollow">/);
+  assert.match(page, /<title>《明天會更好》花卉版 MV（私人對照版）｜銀髮衝冠<\/title>/);
+  assert.match(page, /<h1>《明天會更好》花卉版 MV（私人對照版）<\/h1>/);
+  assert.match(page, /這是私人對照用的參考版本，只供本人觀看，請勿轉傳或公開分享。/);
+  assert.match(page, /需登入擁有者的 Google 帳號才能觀看。/);
+  assert.match(
+    page,
+    /<a href="https:\/\/drive\.google\.com\/file\/d\/1Pl_juqaDryZmvUy2c6bihdZeyxoE0e3Z\/view" target="_blank" rel="noopener noreferrer">開啟影片<\/a>/
+  );
+  assert.match(
+    page,
+    /<a href="https:\/\/drive\.google\.com\/file\/d\/1NR5HqWhev1z0uuSA-KHuxzlNTDOTbEkO\/view" target="_blank" rel="noopener noreferrer">720p 版本<\/a>/
+  );
+  assert.doesNotMatch(page, /<iframe|\/preview/i);
+  assert.match(page, /window\.goatcounter = \{ no_onload: true, no_events: true \}/);
+  assert.match(page, /data-goatcounter="https:\/\/silverrebel71\.goatcounter\.com\/count"/);
+  assert.doesNotMatch(page, /src="\/js\/views\.js"/);
+  const nav = page.match(/<nav[\s\S]*?<\/nav>/);
+  const footer = page.match(/<footer[\s\S]*?<\/footer>/);
+  assert.ok(nav && footer);
+  assert.doesNotMatch(nav[0], /mv-tomorrow|明天會更好|drive\.google\.com/);
+  assert.doesNotMatch(footer[0], /mv-tomorrow|明天會更好|drive\.google\.com/);
+
+  for (const file of walk(site)) {
+    const relPath = path.relative(site, file);
+    if (relPath === rel) continue;
+    const text = fs.readFileSync(file, "utf8");
+    assert.equal(text.includes(slug), false, relPath);
+    assert.equal(text.includes("明天會更好"), false, relPath);
+    for (const id of drives) {
+      assert.equal(text.includes(id), false, relPath);
+    }
+  }
+
+  assert.doesNotMatch(read("sitemap.xml"), new RegExp(slug));
+  assert.doesNotMatch(read("feed.xml"), new RegExp(`${slug}|明天會更好`));
+  assert.doesNotMatch(read("robots.txt"), new RegExp(slug));
+  assert.doesNotMatch(read("index.html"), /no_onload/);
+  assert.doesNotMatch(read("about/index.html"), /no_onload/);
+  assert.doesNotMatch(read("newsletter/index.html"), /no_onload|明天會更好/);
+  assert.doesNotMatch(read("digests/index.html"), /明天會更好/);
+  assert.doesNotMatch(read("exclusives/index.html"), /明天會更好/);
+});
+
 test("text colors clear the contrast bar", () => {
   const css = read("css/site.css");
   const light = variables(css, /(?:^|\n):root \{\n([\s\S]*?)\n\}/);

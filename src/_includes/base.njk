@@ -122,6 +122,11 @@
       {% endif %}
     </div>
   </footer>
+  {% if quietAnalytics -%}
+  <script>
+    window.goatcounter = { no_onload: true, no_events: true };
+  </script>
+  {% endif -%}
   <script data-goatcounter="https://silverrebel71.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script src="/js/theme.js" defer></script>
   {% if kind or page.url == "/" %}
