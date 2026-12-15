@@ -27,6 +27,8 @@ function decode(html) {
     .replace(/&#34;/g, '"')
     .replace(/&#x22;/gi, '"')
     .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/g, "'")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">");
