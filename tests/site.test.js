@@ -139,6 +139,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/digests/2026-11-21/",
     "https://knight272001.github.io/digests/2026-11-25/",
     "https://knight272001.github.io/exclusives/",
+    "https://knight272001.github.io/exclusives/2009-09-15-xie-xiaocai/",
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
     "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
@@ -156,8 +157,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 9);
+  assert.equal(feed.match(/<item>/g).length, 10);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /寫小蔡/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2009-09-15-xie-xiaocai\/<\/link>/);
   assert.match(feed, /凡走過必留下痕跡/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-13-footprints-left-behind\/<\/link>/);
   assert.match(feed, /世紀大驚奇：Jensen 風光重返 Nvidia/);
@@ -478,7 +481,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 9);
+  assert.equal(feed.match(/<item>/g).length, 10);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
