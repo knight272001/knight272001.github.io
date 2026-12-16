@@ -143,6 +143,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/",
     "https://knight272001.github.io/exclusives/2009-09-15-xie-xiaocai/",
     "https://knight272001.github.io/exclusives/2011-11-24-yongding-huanggang/",
+    "https://knight272001.github.io/exclusives/2012-01-01-wo-xiang-xin/",
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
     "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
@@ -160,8 +161,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 11);
+  assert.equal(feed.match(/<item>/g).length, 12);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /我相信/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2012-01-01-wo-xiang-xin\/<\/link>/);
   assert.match(feed, /山中的孩子，來金山磺港體會看海的日子/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2011-11-24-yongding-huanggang\/<\/link>/);
   assert.match(feed, /寫小蔡/);
@@ -486,7 +489,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 11);
+  assert.equal(feed.match(/<item>/g).length, 12);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
