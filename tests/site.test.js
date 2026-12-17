@@ -97,8 +97,8 @@ test("real posts render and the empty digest stays intact", () => {
   assert.match(exclusive, /春節前，帶老娘去北港朝天宮還願/);
   assert.match(exclusive, /2026年2月9日/);
   assert.match(exclusive, /datetime="2026-02-09"/);
-  assert.match(home, /凡走過必留下痕跡/);
-  assert.match(home, /\/exclusives\/2026-12-13-footprints-left-behind\//);
+  assert.match(home, /恭請各位師兄姐歸位/);
+  assert.match(home, /\/exclusives\/2026-12-17-gong-qing-shi-xiong-jie-gui-wei\//);
   assert.match(home, /\/digests\/2026-11-25\//);
   assert.match(home, /世紀大驚奇：Jensen 風光重返 Nvidia/);
   assert.match(digests, /\/digests\/2026-11-25\//);
@@ -147,6 +147,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
     "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
+    "https://knight272001.github.io/exclusives/2026-12-17-gong-qing-shi-xiong-jie-gui-wei/",
     "https://knight272001.github.io/exclusives/beigang-chaotian-temple-with-mom/",
     "https://knight272001.github.io/exclusives/four-beauties-screen-liquor/",
     "https://knight272001.github.io/exclusives/national-day-gongxi-mp-training-center/",
@@ -161,8 +162,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 12);
+  assert.equal(feed.match(/<item>/g).length, 13);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /恭請各位師兄姐歸位/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-17-gong-qing-shi-xiong-jie-gui-wei\/<\/link>/);
   assert.match(feed, /我相信/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2012-01-01-wo-xiang-xin\/<\/link>/);
   assert.match(feed, /山中的孩子，來金山磺港體會看海的日子/);
@@ -202,7 +205,7 @@ test("beigang exclusive is public and listed", () => {
   assert.match(post, /誌之。/);
 });
 
-test("footprints exclusive is the newest public long-form", () => {
+test("footprints exclusive stays public after a newer long-form", () => {
   const post = decode(read("exclusives/2026-12-13-footprints-left-behind/index.html"));
   const listing = decode(read("exclusives/index.html"));
   const home = decode(read("index.html"));
@@ -221,9 +224,41 @@ test("footprints exclusive is the newest public long-form", () => {
   assert.doesNotMatch(post, /class="post-cover"/);
 
   const titles = [...listing.matchAll(/<h2><a href="([^"]+)">([^<]+)<\/a><\/h2>/g)];
-  assert.equal(titles[0][1], "/exclusives/2026-12-13-footprints-left-behind/");
-  assert.equal(titles[0][2], "凡走過必留下痕跡");
-  assert.match(home, /<h2><a href="\/exclusives\/2026-12-13-footprints-left-behind\/">凡走過必留下痕跡<\/a><\/h2>/);
+  assert.equal(titles[0][1], "/exclusives/2026-12-17-gong-qing-shi-xiong-jie-gui-wei/");
+  assert.equal(titles[0][2], "恭請各位師兄姐歸位");
+  assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-13-footprints-left-behind/" && item[2] === "凡走過必留下痕跡"));
+  assert.match(home, /<h2><a href="\/exclusives\/2026-12-17-gong-qing-shi-xiong-jie-gui-wei\/">恭請各位師兄姐歸位<\/a><\/h2>/);
+});
+
+test("gui wei exclusive keeps the original wording and links the video", () => {
+  const post = decode(read("exclusives/2026-12-17-gong-qing-shi-xiong-jie-gui-wei/index.html"));
+  const paragraphs = [
+    "原貼文日期：某年 4 月 16 日（確切年份不詳）",
+    "某年的4/16",
+    "恭請各位師兄姐歸位。",
+    "在邪說橫行下，忍耐被視為懦弱，誠實被視為不設防，禮讓被視為溫吞，守法被視為迂腐。",
+    "於是社會不再重視道德，人在行走不再注意情理而只看有無違法。",
+    "我們平日在各自的崗位上堅守著，為了下一代的發展以及上一代的幸福不停奮鬥著。",
+    "國事如麻，我們曾經期待綠營的善意，藍營的英明，能夠讓中華民國重新繁榮、再度驕傲。",
+    "然而綠營不是忠誠的反對黨，藍營不夠長進，年輕的孩子在錯誤的教育引導下，在一中憲法的國度裡，投降式地稱呼對岸為中國，自願閹割掉堯舜禹湯文武周公孔孟一脈相承的中華文化道統。",
+    "傻傻地配合在台日人執行去中國化，殊不知，去了中華文化，思想也就乏了做人的本分。",
+    "滿街盡是逢日必讚的錯亂孺慕，殊不知滿街橫行的夾腳拖，讓台灣酷似第三世界，與他們朝思暮想的母國東京，大相逕庭；日本人總是擔心造成他人的不便，總是重視穿著禮儀，總是壓抑自我配合團體，地鐵車廂中動輒靜謐的像極墳場，不是嗎？",
+    "台灣早已成為鼓吹日本浪人生態的次殖民地矣。",
+    "恭請各位師兄師姐歸位，您不再飄零孤獨，不再嗟嘆徒呼奈何。我們會像斯巴達三百壯士（衣著覆蓋會完整些，哈哈），鎮守住捍衛國祚命脈的天下第一關，戰技優越，戰志昂揚。",
+    "我們會把所有的師兄姐找回來，像一束筷子，不屈不撓，團結一致。",
+    "Together，我們會穿著少林球衣，打贏世界盃。",
+    "各位師兄姐早安！！",
+  ];
+  assert.match(post, /<h1>恭請各位師兄姐歸位<\/h1>/);
+  assert.match(post, /datetime="2026-12-17"/);
+  assert.match(post, /2026年12月17日/);
+  assert.match(post, /<meta name="author" content="SR71">/);
+  for (const paragraph of paragraphs) {
+    assert.ok(post.includes(`<p>${paragraph}</p>`), paragraph);
+  }
+  assert.match(post, /<p><a href="https:\/\/youtu\.be\/aaPPEOCwPPQ">https:\/\/youtu\.be\/aaPPEOCwPPQ<\/a><\/p>/);
+  assert.doesNotMatch(post, /<iframe/);
+  assert.doesNotMatch(post, /class="post-cover"/);
 });
 
 test("about and newsletter keep their embed markers", () => {
@@ -353,8 +388,8 @@ test("screen-behind exclusive is public with a cover and literal asterisks", () 
   assert.match(post, /property="og:description" content="同學會檯面下的心情，社群上的光鮮亮麗，亂世裡顧好家人、做點公益，也便是了。"/);
   assert.match(listing, /螢幕後面那本經/);
   assert.match(listing, /src="\/assets\/images\/trail-path.jpg"/);
-  assert.match(home, /凡走過必留下痕跡/);
-  assert.match(home, /href="\/exclusives\/2026-12-13-footprints-left-behind\/"/);
+  assert.match(home, /恭請各位師兄姐歸位/);
+  assert.match(home, /href="\/exclusives\/2026-12-17-gong-qing-shi-xiong-jie-gui-wei\/"/);
 });
 
 test("four beauties post shows the bottle photo after the porcelain description", () => {
@@ -489,7 +524,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 12);
+  assert.equal(feed.match(/<item>/g).length, 13);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
