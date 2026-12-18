@@ -144,6 +144,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/2009-09-15-xie-xiaocai/",
     "https://knight272001.github.io/exclusives/2011-11-24-yongding-huanggang/",
     "https://knight272001.github.io/exclusives/2012-01-01-wo-xiang-xin/",
+    "https://knight272001.github.io/exclusives/2014-01-12-sheng-ming-de-kui-tan/",
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
     "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
@@ -162,8 +163,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 13);
+  assert.equal(feed.match(/<item>/g).length, 14);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /每來一回，便增一回對生命的喟歎/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2014-01-12-sheng-ming-de-kui-tan\/<\/link>/);
   assert.match(feed, /恭請各位師兄姐歸位/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-17-gong-qing-shi-xiong-jie-gui-wei\/<\/link>/);
   assert.match(feed, /我相信/);
@@ -259,6 +262,30 @@ test("gui wei exclusive keeps the original wording and links the video", () => {
   assert.match(post, /<p><a href="https:\/\/youtu\.be\/aaPPEOCwPPQ">https:\/\/youtu\.be\/aaPPEOCwPPQ<\/a><\/p>/);
   assert.doesNotMatch(post, /<iframe/);
   assert.doesNotMatch(post, /class="post-cover"/);
+});
+
+test("2014 kui tan exclusive keeps the facebook wording", () => {
+  const post = decode(read("exclusives/2014-01-12-sheng-ming-de-kui-tan/index.html"));
+  const phrases = [
+    "原貼文日期：2014 年 1 月 12 日（臉書）",
+    "這地方我來過好幾次了  每來一回  便增一回對生命的喟歎",
+    "重新去思索逝者  生者  乃至自已的生命",
+    "彼時猶自無辜且不知情地在公海郵輪上航行者呢",
+    "說著的是互勉珍重   怎料",
+    "就在這特晴朗光風霩月的午後",
+    "我看著你標幟般的白髮穿著重孝",
+    "要恰如其份地扮演",
+    "這個家族在您的身影守謢下",
+    "這天地方才如此引人流連沉緬啊",
+    "MP.WEIXIN.QQ.COM",
+    "☞她12岁，供四个哥上大学，哥哥们为她穿孝衣，她是全村第一个未成年却能埋进祖林的人。亿人看完流泪",
+    "死者申春玲是一位年仅16岁小姑娘，但她却享受了这个村最高的葬礼规格，她的四个哥哥穿上了为父母送葬才能穿上的孝衣。",
+    "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzA4ODIxOQ%3D%3D&appmsgid=10015015&itemidx=1&sign=10ec5832b660bd4a309c94f653e0fda5&scene=2&uin=MTQxNjUxNjQwMQ%3D%3D&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfpb06tWR5csDUBxLO20VmcLzs3DbUZ3WcUeaNhE8Kko_kSeIu2kzYVf5z0sE_aem_5NXFwoaxkLcPLMtygCYtxg",
+  ];
+  assert.match(post, /<h1>每來一回，便增一回對生命的喟歎<\/h1>/);
+  assert.match(post, /datetime="2014-01-12"/);
+  assert.match(post, /<meta name="author" content="SR71">/);
+  for (const phrase of phrases) assert.ok(post.includes(phrase), phrase);
 });
 
 test("about and newsletter keep their embed markers", () => {
@@ -524,7 +551,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 13);
+  assert.equal(feed.match(/<item>/g).length, 14);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
