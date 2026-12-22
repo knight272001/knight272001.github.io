@@ -488,6 +488,16 @@ test("x ticker follows xposts.json and stays out of feeds", () => {
   const { tickerModel } = require("../lib/xposts");
   const posts = JSON.parse(fs.readFileSync(path.join(root, "src/_data/xposts.json"), "utf8"));
   const model = tickerModel(posts);
+  assert.equal(posts[0].id, "2026-12-22-luka-dongzhi");
+  assert.equal(posts[0].text, "喜逢冬至，平安吉祥！");
+  assert.equal(posts[0].url, "https://54088.tw/exclusives/2026-12-22-luka-dongzhi/");
+  assert.equal(posts[1].id, "2019-12-22-wemo-zuoying");
+  assert.equal(posts[1].text, "青年已騎Wemo走，此地空留機車位");
+  assert.equal(posts[1].url, "https://54088.tw/exclusives/2019-12-22-wemo-zuoying/");
+  assert.equal(model.posts[0].id, "2026-12-22-luka-dongzhi");
+  assert.equal(model.posts[0].text, "喜逢冬至，平安吉祥！");
+  assert.equal(model.posts[1].id, "2019-12-22-wemo-zuoying");
+  assert.equal(model.posts[1].text, "青年已騎Wemo走，此地空留機車位");
   const pages = [
     "index.html",
     "about/index.html",
