@@ -35,6 +35,16 @@ members: true
 
 這種文章不會有頁面，也不會出現在列表、首頁、RSS、sitemap。長文和 Digest 都適用。
 
+### 未列出
+
+只給知道網址的人預覽時，在 frontmatter 加這一行，`true` 不加引號：
+
+```yaml
+unlisted: true
+```
+
+這種文章仍會產生頁面，頁面會標 `noindex, nofollow`。它不會出現在首頁、列表、RSS、sitemap。拿掉這一行後，就會跟其他文章一樣公開。長文和 Digest 都適用。
+
 ## 照片與封面
 
 圖片放在 `assets/images/`。這個資料夾會跟網站一起發布。

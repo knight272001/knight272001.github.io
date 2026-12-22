@@ -112,6 +112,45 @@ test("real posts render and the empty digest stays intact", () => {
   assert.equal(fs.existsSync(path.join(site, "digests/2026-11-15/index.html")), false);
 });
 
+test("unlisted exclusive is previewable and absent from public listings", () => {
+  const page = decode(read("exclusives/2019-12-22-wemo-zuoying/index.html"));
+  const home = decode(read("index.html"));
+  const listing = decode(read("exclusives/index.html"));
+  const feed = decode(read("feed.xml"));
+  const sitemap = read("sitemap.xml");
+  const phrases = [
+    "2019-12-22-wemo-zuoying",
+    "青年已騎Wemo走，此地空留機車位",
+    "吃的特飽",
+    "年青爸爸",
+    "朋星",
+    "藍芽",
+    "〉〉〉〉〉",
+  ];
+
+  assert.match(page, /<h1>青年已騎Wemo走，此地空留機車位<\/h1>/);
+  assert.match(page, /datetime="2019-12-22"/);
+  assert.match(page, /<meta name="robots" content="noindex, nofollow">/);
+  assert.match(page, /原貼文日期：2019-12-22/);
+  assert.match(page, /因為午餐吃的特飽/);
+  assert.match(page, /（年青爸爸相信我/);
+  assert.match(page, /正像位朋星般陪伴著遊客合影留念/);
+  assert.match(page, /我的藍芽耳機彈盡援絕宣告陣亡先/);
+  assert.match(page, /此地空留機車位。〉〉〉〉〉我的wemo機車，被騎走了！！！！！/);
+  assert.match(page, /好聰明啊我（只是非常疲累便是）/);
+
+  for (const [name, text] of [
+    ["index.html", home],
+    ["exclusives/index.html", listing],
+    ["feed.xml", feed],
+    ["sitemap.xml", sitemap],
+  ]) {
+    for (const phrase of phrases) {
+      assert.equal(text.includes(phrase), false, `${name} contains ${phrase}`);
+    }
+  }
+});
+
 test("members posts are absent from every public file", () => {
   const banned = [
     "公開網站不該出現這句",

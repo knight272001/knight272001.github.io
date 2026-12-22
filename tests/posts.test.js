@@ -4,7 +4,7 @@ const os = require("os");
 const path = require("path");
 const test = require("node:test");
 const { formatDisplay, formatIso, formatRss } = require("../lib/dates");
-const { membersState, onlyPublic, publicSlug, readRaw, validatePost } = require("../lib/posts");
+const { membersState, onlyPublic, publicSlug, readRaw, unlistedState, validatePost } = require("../lib/posts");
 
 const root = path.join(__dirname, "..");
 
@@ -112,6 +112,13 @@ test("members flag only accepts real booleans", () => {
   assert.throws(() => membersState("true", "x"), /members/);
 });
 
+test("unlisted flag only accepts real booleans", () => {
+  assert.equal(unlistedState(undefined, "x"), "listed");
+  assert.equal(unlistedState(false, "x"), "listed");
+  assert.equal(unlistedState(true, "x"), "unlisted");
+  assert.throws(() => unlistedState("true", "x"), /unlisted/);
+});
+
 test("public collections drop hidden posts and sort newest first", () => {
   const items = [
     { date: "2026-11-01", inputPath: "old.md", url: "/old/", data: { slug: "old" } },
@@ -128,6 +135,29 @@ test("public collections drop hidden posts and sort newest first", () => {
       data: { slug: "mid", members: false },
     },
     { date: "2026-11-05", inputPath: "gone.md", url: false, data: { slug: "gone" } },
+  ];
+
+  assert.deepEqual(
+    onlyPublic(items).map((item) => item.data.slug),
+    ["mid", "old"]
+  );
+});
+
+test("public collections drop unlisted posts that still have a page", () => {
+  const items = [
+    { date: "2026-11-01", inputPath: "old.md", url: "/old/", data: { slug: "old" } },
+    {
+      date: "2026-11-20",
+      inputPath: "preview.md",
+      url: "/preview/",
+      data: { slug: "preview", unlisted: true },
+    },
+    {
+      date: "2026-11-10",
+      inputPath: "mid.md",
+      url: "/mid/",
+      data: { slug: "mid", unlisted: false },
+    },
   ];
 
   assert.deepEqual(
