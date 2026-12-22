@@ -112,25 +112,15 @@ test("real posts render and the empty digest stays intact", () => {
   assert.equal(fs.existsSync(path.join(site, "digests/2026-11-15/index.html")), false);
 });
 
-test("unlisted exclusive is previewable and absent from public listings", () => {
+test("wemo zuoying exclusive is public and listed", () => {
   const page = decode(read("exclusives/2019-12-22-wemo-zuoying/index.html"));
-  const home = decode(read("index.html"));
   const listing = decode(read("exclusives/index.html"));
   const feed = decode(read("feed.xml"));
   const sitemap = read("sitemap.xml");
-  const phrases = [
-    "2019-12-22-wemo-zuoying",
-    "青年已騎Wemo走，此地空留機車位",
-    "吃的特飽",
-    "年青爸爸",
-    "朋星",
-    "藍芽",
-    "〉〉〉〉〉",
-  ];
 
   assert.match(page, /<h1>青年已騎Wemo走，此地空留機車位<\/h1>/);
   assert.match(page, /datetime="2019-12-22"/);
-  assert.match(page, /<meta name="robots" content="noindex, nofollow">/);
+  assert.doesNotMatch(page, /<meta name="robots" content="noindex, nofollow">/);
   assert.match(page, /原貼文日期：2019-12-22/);
   assert.match(page, /因為午餐吃的特飽/);
   assert.match(page, /（年青爸爸相信我/);
@@ -138,17 +128,11 @@ test("unlisted exclusive is previewable and absent from public listings", () => 
   assert.match(page, /我的藍芽耳機彈盡援絕宣告陣亡先/);
   assert.match(page, /此地空留機車位。〉〉〉〉〉我的wemo機車，被騎走了！！！！！/);
   assert.match(page, /好聰明啊我（只是非常疲累便是）/);
-
-  for (const [name, text] of [
-    ["index.html", home],
-    ["exclusives/index.html", listing],
-    ["feed.xml", feed],
-    ["sitemap.xml", sitemap],
-  ]) {
-    for (const phrase of phrases) {
-      assert.equal(text.includes(phrase), false, `${name} contains ${phrase}`);
-    }
-  }
+  assert.match(listing, /href="\/exclusives\/2019-12-22-wemo-zuoying\/"/);
+  assert.match(listing, /青年已騎Wemo走，此地空留機車位/);
+  assert.match(feed, /青年已騎Wemo走，此地空留機車位/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2019-12-22-wemo-zuoying\/<\/link>/);
+  assert.match(sitemap, /https:\/\/knight272001\.github\.io\/exclusives\/2019-12-22-wemo-zuoying\//);
 });
 
 test("members posts are absent from every public file", () => {
@@ -184,6 +168,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/2011-11-24-yongding-huanggang/",
     "https://knight272001.github.io/exclusives/2012-01-01-wo-xiang-xin/",
     "https://knight272001.github.io/exclusives/2014-01-12-sheng-ming-de-kui-tan/",
+    "https://knight272001.github.io/exclusives/2019-12-22-wemo-zuoying/",
     "https://knight272001.github.io/exclusives/2026-11-17-screen-behind/",
     "https://knight272001.github.io/exclusives/2026-11-20-korea-csat-anti-cheating/",
     "https://knight272001.github.io/exclusives/2026-12-13-footprints-left-behind/",
@@ -204,8 +189,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 16);
+  assert.equal(feed.match(/<item>/g).length, 17);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /青年已騎Wemo走，此地空留機車位/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2019-12-22-wemo-zuoying\/<\/link>/);
   assert.match(feed, /大家早安，這是每天督促我努力賺錢的主子/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-21-luka-morning\/<\/link>/);
   assert.match(feed, /卡其帆布包・收納配置示意圖/);
@@ -277,6 +264,7 @@ test("footprints exclusive stays public after a newer long-form", () => {
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-19-khaki-bag-diagram/" && item[2] === "卡其帆布包・收納配置示意圖"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-17-gong-qing-shi-xiong-jie-gui-wei/" && item[2] === "恭請各位師兄姐歸位"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-13-footprints-left-behind/" && item[2] === "凡走過必留下痕跡"));
+  assert.ok(titles.some((item) => item[1] === "/exclusives/2019-12-22-wemo-zuoying/" && item[2] === "青年已騎Wemo走，此地空留機車位"));
   assert.match(home, /<h2><a href="\/exclusives\/2026-12-21-luka-morning\/">大家早安，這是每天督促我努力賺錢的主子<\/a><\/h2>/);
 });
 
@@ -598,7 +586,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 16);
+  assert.equal(feed.match(/<item>/g).length, 17);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
