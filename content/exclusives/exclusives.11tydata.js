@@ -1,4 +1,4 @@
-const { isHidden, publicSlug, validatePost } = require("../../lib/posts");
+const { isHidden, isUnlisted, publicSlug, validatePost } = require("../../lib/posts");
 
 module.exports = {
   layout: "post.njk",
@@ -8,6 +8,7 @@ module.exports = {
     kicker: () => "長文",
     kickerEn: () => "Exclusive",
     backLabel: () => "全部長文",
+    robots: (data) => (isUnlisted(data) ? "noindex, nofollow" : undefined),
   },
   permalink(data) {
     validatePost(data);
