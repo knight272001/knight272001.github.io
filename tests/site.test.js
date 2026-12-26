@@ -97,8 +97,8 @@ test("real posts render and the empty digest stays intact", () => {
   assert.match(exclusive, /春節前，帶老娘去北港朝天宮還願/);
   assert.match(exclusive, /2026年2月9日/);
   assert.match(exclusive, /datetime="2026-02-09"/);
-  assert.match(home, /連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！/);
-  assert.match(home, /\/exclusives\/2026-12-26-court-seven-tenths\//);
+  assert.match(home, /你可以是跳傘的史懷哲/);
+  assert.match(home, /\/exclusives\/2026-12-27-parachuting-schweitzer\//);
   assert.match(home, /\/digests\/2026-11-25\//);
   assert.match(home, /世紀大驚奇：Jensen 風光重返 Nvidia/);
   assert.match(digests, /\/digests\/2026-11-25\//);
@@ -177,6 +177,7 @@ test("sitemap lists only public urls", () => {
     "https://knight272001.github.io/exclusives/2026-12-21-luka-morning/",
     "https://knight272001.github.io/exclusives/2026-12-22-luka-dongzhi/",
     "https://knight272001.github.io/exclusives/2026-12-26-court-seven-tenths/",
+    "https://knight272001.github.io/exclusives/2026-12-27-parachuting-schweitzer/",
     "https://knight272001.github.io/exclusives/beigang-chaotian-temple-with-mom/",
     "https://knight272001.github.io/exclusives/four-beauties-screen-liquor/",
     "https://knight272001.github.io/exclusives/national-day-gongxi-mp-training-center/",
@@ -191,8 +192,10 @@ test("rss contains the public posts", () => {
   const feed = decode(read("feed.xml"));
   assert.match(feed, /^<\?xml/);
   assert.match(feed, /<rss /);
-  assert.equal(feed.match(/<item>/g).length, 19);
+  assert.equal(feed.match(/<item>/g).length, 20);
   assert.doesNotMatch(feed, /範例 Digest|範例文章|今天沒有新聞|sample-layout|2026-11-15/);
+  assert.match(feed, /你可以是跳傘的史懷哲/);
+  assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-27-parachuting-schweitzer\/<\/link>/);
   assert.match(feed, /連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！/);
   assert.match(feed, /<link>https:\/\/knight272001\.github\.io\/exclusives\/2026-12-26-court-seven-tenths\/<\/link>/);
   assert.match(feed, /青年已騎Wemo走，此地空留機車位/);
@@ -265,15 +268,16 @@ test("footprints exclusive stays public after a newer long-form", () => {
   assert.doesNotMatch(post, /class="post-cover"/);
 
   const titles = [...listing.matchAll(/<h2><a href="([^"]+)">([^<]+)<\/a><\/h2>/g)];
-  assert.equal(titles[0][1], "/exclusives/2026-12-26-court-seven-tenths/");
-  assert.equal(titles[0][2], "連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！");
+  assert.equal(titles[0][1], "/exclusives/2026-12-27-parachuting-schweitzer/");
+  assert.equal(titles[0][2], "你可以是跳傘的史懷哲");
+  assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-26-court-seven-tenths/" && item[2] === "連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-22-luka-dongzhi/" && item[2] === "冬至快樂，Luka 陪你吃元宵"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-21-luka-morning/" && item[2] === "大家早安，這是每天督促我努力賺錢的主子"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-19-khaki-bag-diagram/" && item[2] === "卡其帆布包・收納配置示意圖"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-17-gong-qing-shi-xiong-jie-gui-wei/" && item[2] === "恭請各位師兄姐歸位"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2026-12-13-footprints-left-behind/" && item[2] === "凡走過必留下痕跡"));
   assert.ok(titles.some((item) => item[1] === "/exclusives/2019-12-22-wemo-zuoying/" && item[2] === "青年已騎Wemo走，此地空留機車位"));
-  assert.match(home, /<h2><a href="\/exclusives\/2026-12-26-court-seven-tenths\/">連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！<\/a><\/h2>/);
+  assert.match(home, /<h2><a href="\/exclusives\/2026-12-27-parachuting-schweitzer\/">你可以是跳傘的史懷哲<\/a><\/h2>/);
 });
 
 test("gui wei exclusive keeps the original wording and links the video", () => {
@@ -458,8 +462,8 @@ test("screen-behind exclusive is public with a cover and literal asterisks", () 
   assert.match(post, /property="og:description" content="同學會檯面下的心情，社群上的光鮮亮麗，亂世裡顧好家人、做點公益，也便是了。"/);
   assert.match(listing, /螢幕後面那本經/);
   assert.match(listing, /src="\/assets\/images\/trail-path.jpg"/);
-  assert.match(home, /連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！/);
-  assert.match(home, /href="\/exclusives\/2026-12-26-court-seven-tenths\/"/);
+  assert.match(home, /你可以是跳傘的史懷哲/);
+  assert.match(home, /href="\/exclusives\/2026-12-27-parachuting-schweitzer\/"/);
 });
 
 test("four beauties post shows the bottle photo after the porcelain description", () => {
@@ -604,7 +608,7 @@ test("daily news pages list every link and stay out of rss", () => {
     assert.equal(earlier, null);
   }
 
-  assert.equal(feed.match(/<item>/g).length, 19);
+  assert.equal(feed.match(/<item>/g).length, 20);
   assert.doesNotMatch(feed, /\/news\/|今天的40則新聞/);
   assert.equal(fs.existsSync(path.join(site, `news/${newest.date}/index.html`)), true);
 });
