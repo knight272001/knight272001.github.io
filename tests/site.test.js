@@ -500,16 +500,16 @@ test("x ticker follows xposts.json and stays out of feeds", () => {
   const { tickerModel } = require("../lib/xposts");
   const posts = JSON.parse(fs.readFileSync(path.join(root, "src/_data/xposts.json"), "utf8"));
   const model = tickerModel(posts);
-  assert.equal(posts[0].id, "2136934978155852005");
-  assert.equal(posts[0].text, "你可以是跳傘的史懷哲：每次看到善良的人受傷，覺得自己破損而不再完整時，我總會想起「跳傘」和「史懷哲」兩個字眼。趕快跳傘、趕快reset、趕快restart！你一定會是一位很棒很棒的史懷哲的！！！");
-  assert.equal(posts[0].url, "https://x.com/knight272001/status/2136934978155852005");
-  assert.equal(posts[1].id, "2026-12-26-court-seven-tenths");
-  assert.equal(posts[1].text, "連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！");
-  assert.equal(posts[1].url, "https://54088.tw/exclusives/2026-12-26-court-seven-tenths/");
-  assert.equal(model.posts[0].id, "2136934978155852005");
-  assert.equal(model.posts[0].text, "你可以是跳傘的史懷哲：每次看到善良的人受傷，覺得自己破損而不再完整時，我總會想起「跳傘」和「史懷哲」兩個字眼。趕快跳傘、趕快reset、趕快restart！你一定會是一位很棒很棒的史懷哲的！！！");
-  assert.equal(model.posts[1].id, "2026-12-26-court-seven-tenths");
-  assert.equal(model.posts[1].text, "連長應負起七成責任自裁的排長應負起三成責任，英明的法官您是不是判決書寫反了？？？！！！");
+  assert.equal(posts[0].id, "2137183947645706415");
+  assert.equal(posts[0].text, "北極星童軍團是一個很神奇的童軍團，童軍運動真是老少皆宜，敬天愛人:-) Here lives a scout ready to serve. 準備，日行一善，人生以服務為目的。向所有現職孩子王們致敬，三指左握!!");
+  assert.equal(posts[0].url, "https://x.com/knight272001/status/2137183947645706415");
+  assert.equal(posts[1].id, "2136934978155852005");
+  assert.equal(posts[1].text, "你可以是跳傘的史懷哲：每次看到善良的人受傷，覺得自己破損而不再完整時，我總會想起「跳傘」和「史懷哲」兩個字眼。趕快跳傘、趕快reset、趕快restart！你一定會是一位很棒很棒的史懷哲的！！！");
+  assert.equal(posts[1].url, "https://x.com/knight272001/status/2136934978155852005");
+  assert.equal(model.posts[0].id, "2137183947645706415");
+  assert.equal(model.posts[0].text, "北極星童軍團是一個很神奇的童軍團，童軍運動真是老少皆宜，敬天愛人:-) Here lives a scout ready to serve. 準備，日行一善，人生以服務為目的。向所有現職孩子王們致敬，三指左握!!");
+  assert.equal(model.posts[1].id, "2136934978155852005");
+  assert.equal(model.posts[1].text, "你可以是跳傘的史懷哲：每次看到善良的人受傷，覺得自己破損而不再完整時，我總會想起「跳傘」和「史懷哲」兩個字眼。趕快跳傘、趕快reset、趕快restart！你一定會是一位很棒很棒的史懷哲的！！！");
   const pages = [
     "index.html",
     "about/index.html",
